@@ -1,0 +1,18 @@
+body { margin: 0; background-color: #FFF4E2; font-family: Verdana; color: #222222; }
+h1, h2, h3 { font-family: Georgia; color: #2B1B3F; }
+.header { background-color: #2B1B3F; padding: 20px 40px; }
+.header h1 { color: white; margin: 0; }
+.header p { color: #F5B82E; margin: 5px 0 0 0; }
+.nav { background-color: #F5B82E; padding: 12px 40px; }
+.nav a { color: #2B1B3F; font-weight: bold; text-decoration: none; margin-right: 18px; }
+.nav a.active { background-color: #2B1B3F; color: white; padding: 6px 10px; }
+.main { padding: 10px 40px 25px 40px; }
+.box { background-color: #E9E3F3; padding: 15px 20px; margin-bottom: 15px; }
+.row { display: flex; gap: 20px; }
+.row .box { flex: 1; }
+table { width: 100%; border-collapse: collapse; background-color: #E9E3F3; }
+th { background-color: #2B1B3F; color: white; padding: 10px; text-align: left; }
+td { padding: 10px; border-bottom: 1px solid #2B1B3F; }
+.date { background-color: #F5B82E; font-weight: bold; }
+.footer { background-color: #2B1B3F; color: white; padding: 15px 40px; }
+.footer a { color: #F5B82E; margin-right: 12px; }
