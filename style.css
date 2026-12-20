@@ -16,3 +16,4 @@ td { padding: 10px; border-bottom: 1px solid #2B1B3F; }
 .date { background-color: #F5B82E; font-weight: bold; }
 .footer { background-color: #2B1B3F; color: white; padding: 15px 40px; }
 .footer a { color: #F5B82E; margin-right: 12px; }
+.notice { background-color: #F5B82E; color: #2B1B3F; padding: 12px 20px; font-weight: bold; }
